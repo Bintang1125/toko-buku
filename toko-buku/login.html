@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - Toko Buku</title>
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="navbar-logo">Toko <span>Buku</span></a>
+    <div class="navbar-nav">
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+      <a href="crud.html">CRUD</a>
+    </div>
+    <div class="navbar-extra">
+      <a href="index.html">Back</a>
+    </div>
+  </nav>
+
+  <section class="about" style="min-height:70vh; padding-top:7rem;">
+    <h2><span>Login</span> Akun</h2>
+    <div style="max-width:40rem;margin:2rem auto;background:#111;padding:2rem;border-radius:8px;">
+      <form id="loginForm">
+        <div style="margin-bottom:1rem;">
+          <label>Username</label><br>
+          <input id="login-username" type="text" placeholder="username" required style="width:100%;padding:0.8rem;margin-top:0.4rem;background:transparent;border:1px solid #333;color:#fff;border-radius:6px;">
+        </div>
+        <div style="margin-bottom:1rem;">
+          <label>Password</label><br>
+          <input id="login-password" type="password" placeholder="password" required style="width:100%;padding:0.8rem;margin-top:0.4rem;background:transparent;border:1px solid #333;color:#fff;border-radius:6px;">
+        </div>
+        <button type="submit" class="cta" style="display:inline-block;padding:0.8rem 1.6rem;border-radius:6px;">Login</button>
+        <a href="register.html" style="margin-left:1rem;color:var(--primary);">Buat akun</a>
+      </form>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CRUD - Toko Buku</title>
+  <link href="css/style.css" rel="stylesheet" />
+  <style>
+    .card { background:#111;padding:1rem;border-radius:8px;margin:1rem 0; }
+    table { width:100%; border-collapse: collapse; margin-top:1rem; }
+    th, td { padding:0.6rem; text-align:left; border-bottom:1px solid #222; }
+    .actions button { margin-right:0.4rem; }
+    .small { font-size:0.9rem; opacity:0.9; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="navbar-logo">Toko <span>Buku</span></a>
+    <div class="navbar-nav">
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+      <a href="crud.html">CRUD</a>
+    </div>
+    <div class="navbar-extra">
+      <a href="#" id="logoutBtn">Logout</a>
+    </div>
+  </nav>
+
+  <section class="about" style="min-height:70vh; padding-top:7rem;">
+    <h2><span>Kelola</span> Buku</h2>
+    <div class="card" style="max-width:60rem;margin:auto;">
+      <form id="bookForm">
+        <input type="hidden" id="book-id">
+        <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+          <input id="book-title" placeholder="Judul buku" required style="flex:2;padding:0.6rem;background:transparent;border:1px solid #333;color:#fff;border-radius:6px;">
+          <input id="book-author" placeholder="Penulis" required style="flex:1;padding:0.6rem;background:transparent;border:1px solid #333;color:#fff;border-radius:6px;">
+          <input id="book-price" placeholder="Harga (IDR)" required style="width:10rem;padding:0.6rem;background:transparent;border:1px solid #333;color:#fff;border-radius:6px;">
+          <button type="submit" class="cta">Simpan</button>
+        </div>
+      </form>
+
+      <div id="booksList" style="margin-top:1rem;"></div>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
